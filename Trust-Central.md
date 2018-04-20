@@ -1,20 +1,14 @@
-Thank you for putting the proposal to a more accessible workspace. Here's my exploratory writeup. I tried to go through the process.
-
-Please note, my purpose is not to propose something different. I just attempted to write it through. Also I have not yet read through all relevant context information and certainly am not even aware of many things.
-
--Priit
-
 ## "Trust Central" - the eIDAS node discovery and trust establishment system
 
 > "The node operator shall communicate the metadata of the node management in a standardised machine processable manner and in a secure and trustworthy way." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 9-1
 
-Implementation regulation is not very specific what the "secure and trustworthy way" could be. Currently, eIDAS nodes are made known to each other and trust relationship established in informal, non-mechanised way.
+Implementation regulation is not very specific about what the "secure and trustworthy way" should be. In present practice eIDAS nodes are made known to each other and trust relationship established between them in informal, non-mechanised way.
 
-With growth of eIDAS network, this becomes burdensome. Even now, Member States are not sure how exactly trust will be established. A more detailed procedure has been called. 
+While maybe not so big problem today, with growth of eIDAS network, this becomes burdensome, costly and error-prone. Even now, at least some Member States are not sure how exactly trust will be established. A more detailed procedure has been called. 
 
-"Trust Central" is a concept of a procedure and a corresponding system that increases scalability of trust management in eIDAS network.
+"Trust Central" is a concept for a more scalable system. Please note that this is a writeup from the basis of incomplete knowledge. Certainly I do not want to propose something different from Stefan's. Neither do I want to bring in different terminology. Take this just as a story, an envisioning exercise - a story that can be rewritten and/or merged with other stories.
 
-There are things that node operator can say and things that he can not. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
+Let us start from the stipulation of 2015/1501 Art 9-1: "The node operator shall communicate the metadata [..]". There are things that node operator can say and assert - and things that he can say but can not assert. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
 
 Only national eIDAS authority can say who is legitimate node operator. (But see remarks 1 and 2 below). National eIDAS authority also must have a procedure to revoke a node operator from his status.
 
