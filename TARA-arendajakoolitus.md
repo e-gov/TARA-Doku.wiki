@@ -32,7 +32,7 @@ PRAKTIKA I: Autentimise läbitegemine näite-klientrakenduses
 - seos asutuse senise autentimislahendusega
 - skoop `eidasonly`
 
-#### 4 Liitumistaotlus 
+#### 4 Liitumistaotlus (Holger)
 - tehnilised andmed, mis tuleb esitada
 
 PRAKTIKA II: Liitumistaotluse koostamine
