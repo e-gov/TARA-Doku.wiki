@@ -13,7 +13,7 @@ Let us start from the stipulation of 2015/1501 Art 9-1: "The node operator shall
 Only national eIDAS authority can say who is legitimate node operator. (But see remarks 1 and 2 below). National eIDAS authority also must have a procedure to revoke a node operator from his status.
 
 We can envisage a system, resembling CEF eDelivery PKI Service [1], where:
-- each national eIDAS authority has account
+- each national eIDAS authority has an account
 - and using a secure web browser interface, enters metadata about nodes:
   - node operator name
   - node metadata URL
@@ -25,26 +25,25 @@ We can envisage a system, resembling CEF eDelivery PKI Service [1], where:
 
 (See remark 3).
 
-The system can be named "eIDAS Trust Central" or like that (many names possible). We use a provisory name "Trust Central" here (finding the best name is not focus here).
+The system can be named "eIDAS Trust Central" or something like that (many names possible). (Names are extremely important but finding the best name is not my focus here).
 
-"Trust Central" has to operate in conformance to detailed and exact policy (similar to certification policy).
+"Trust Central" has to operate strictly by a detailed, exact policy (similar to certification policy).
 
-"Trust Central" has to be governed by interested Member States (represented by national eIDAS authorities). Charter.  Management Board, with equal representation of Member States. Open to join for other countries. (See remark 4).
+"Trust Central" has to be governed by interested Member States (represented by national eIDAS authorities). Charter.  Management Board, with equal representation of Member States. Open to admit new countries. (See remark 4).
 
 "Trust Central" can be operated by a public or even private body, under contract with Management Board. Compare with CEF eDelivery PKI Service, where EC has contracted private companies to provide technical certification services.
 
-"Trust Central", adhering to the principle of single responsibility, focuses on solving a single problem - mechanisation of trust establishment in eIDAS network (among eIDAS nodes). Accordingly, data gathered in "Trust Central" is minimal data required to establish trust in the growing eIDAS network.
+"Trust Central", adhering to the principle of single responsibility, focuses on solving a single problem - scalable, mechanised trust establishment in eIDAS network (among eIDAS nodes). Accordingly, data gathered in "Trust Central" is minimal data required to establish trust in the growing eIDAS network.
 
 "Trust Central", in secondary role, functions as node discovery service.
 
 "Trust Central" does not gather complete metadata about nodes. Node operators will still publish metadata, according to eIDAS SAML protocol. 
 
 "Trust Central" compiles a daily machine-readable list of aforementioned trust data ("Trust Data") and makes it publicly available.
-- Alternative: makes it available only to node operators and national eIDAS authorities. Analysis needed to establish if hiding of that data is necessary and feasible. Nodes publish some data in any case.
+- Alternative: makes it available only to node operators and national eIDAS authorities. Analysis is needed to establish if hiding of that data is necessary and feasible. Nodes publish some data in any case.
 
 Node operators use "Trust Data" as follows:
-- Connector service operator discovers from "Trust Data" available proxy services and their essential characteristics.
-For detailed metadata, operator makes a SAML request to proxy service, using "Trust Data" as instrument.
+- Connector service operator discovers from "Trust Data" available proxy services and learn about their essential characteristics. To get detailed metadata, operator makes a SAML request to proxy service, using "Trust Data" as an instrument.
 - Proxy service operator uses "Trust Central" to verify legitimacy and authenticity of incoming authentication requests.   
 
 A simple, yet secure technical system, offering the following functionalities, will be developed to enable "Trust Central" operation:
