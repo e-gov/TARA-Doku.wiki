@@ -52,8 +52,8 @@ The system can be named "eIDAS Trust Central" or something like that (many names
 - Alternative: makes it available only to node operators and national eIDAS authorities. Analysis is needed to establish if hiding of that data is necessary and feasible. Nodes publish some data in any case.
 
 Node operators use "Trust Data" as follows:
-- Connector service operator discovers from "Trust Data" available proxy services and learn about their essential characteristics. To get detailed metadata, operator makes a SAML request to proxy service, using "Trust Data" as an instrument.
-- Proxy service operator uses "Trust Central" to verify legitimacy and authenticity of incoming authentication requests.   
+- connector service operator discovers from "Trust Data" available proxy services and learns about their essential characteristics. To get detailed metadata, operator makes a SAML request to proxy service, using "Trust Data" as an instrument.
+- proxy service operator uses "Trust Central" to verify legitimacy and authenticity of incoming authentication requests.   
 
 A simple, yet secure technical system, offering the following functionalities, will be developed to enable "Trust Central" operation:
 - accounts of national eIDAS authorities
@@ -68,7 +68,7 @@ Effect from the system would be significant. In eIDAS network of `P` proxy servi
 
 **Remarks**
 
-(1) eIDAS law has no term "national eIDAS authority", but speaks about "Member States". But "Member State" is too abstract for mechanised procedure. There is the legal term "national point of single contact"
+(1) eIDAS law has no term "national eIDAS authority", but speaks about "Member States". But "Member State" is too abstract for mechanised procedure. There is the legal term "national point of single contact":
 
 > "each Member State shall designate a point of single contact." [(EU) 2015/296](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015D0296&from=EN).
 
@@ -86,15 +86,15 @@ Implementation act 2015/296 does not detail responsibilities of national point o
 
 (7) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
 
-(8) Compare this to evolution of eDelivery. When eDelivery started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the only viable model of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon eDelivery philosophy evolved - first to a view that each ministry could have a e-Delivery node, then to the view private entities could have their eDelivery nodes as well. (Why not, indeed?) This means ultimately 10,000s of nodes.
+(8) Compare this to evolution of eDelivery. When eDelivery started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the only viable model of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon eDelivery philosophy evolved - first to a view that each ministry could have a e-Delivery node, then to the view that private entities could have their eDelivery nodes as well. (Why not, indeed?) This means ultimately 10,000s of nodes.
 
-(9) Our experience in operating similar networks (X-Road and DHX, the national document exchange layer) is that as national authority we should limit our role to definition of technical protocols and minimal set trust establishment activities. We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. But we do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
+(9) Our experience in operating similar networks (X-Road and DHX, the national document exchange layer) is that as national authority we should limit our role to definition of technical protocols and a minimal set trust establishment activities. We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. But we do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
 
-(10) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
+(10) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would mean 100s or 1000s of connector nodes - and a mechanised trust management solution.
  
-(11) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.
+(11) Some PKI and trust management expert has written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.
 
-(12) Of course, there are - and remain - philosophical concerns against a centralised system. However, no system can be fully decentralised. Central element should be kept to minimum and defined, limited purpose. Unrealistic expectations should not be put on centralised system. For example, a mechanised central system does not eliminate the need for out-of-band communication among eIDAS network participants.
+(12) Of course, there are - and remain - philosophical concerns against a centralised system. However, no system can be fully decentralised. Central element should be kept to minimum and a defined, limited purpose. Unrealistic expectations should not be put on the centralised system. For example, a mechanised central system does not eliminate the need for out-of-band communication among eIDAS network participants.
 
 References
 
