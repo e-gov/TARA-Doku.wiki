@@ -1,6 +1,6 @@
 ## "Trust Central" - the eIDAS node discovery and trust establishment system
 
-Priit Parmakson
+Priit Parmakson<br>
 Senior Architect, Estonian Information System Agency, priit.parmakson@ria.ee
 
 20.04.2018
