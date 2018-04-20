@@ -60,9 +60,9 @@ A simple, yet secure technical system, offering the following functionalities, w
 
 The technical system must be so simple that a new operator of "Trust Central" could install it with no significant effort or even rewrite it from scratch. (Still, operator presumably has to have significant resources to provide for highly dependable and secure environment for technical system operation).
 
-"Trust Central" signs the "Trust Data" and publishes the signing public key. The key functions as trust anchor is brought to the attention of node operators by national eIDAS authorities (presumable already in node registration process). 
+"Trust Central" signs the "Trust Data" and publishes the signing public key. That key functions as trust anchor and is brought to the attention of node operators by national eIDAS authorities (presumable already in node registration process). 
 
-Effect from the system would be significant. In eIDAS network of P proxy services and C connectors, proxy service node would need establish C trust anchors (20..100 or more). Connector service node would need to set 20..30 trust anchors.
+Effect from the system would be significant. In eIDAS network of `P` proxy services and `C` connectors, proxy service node would need establish `C` trust anchors (20..100 or more). Connector service node would need to set `P` trust anchors (20..30).
 
 **Remarks**
 
@@ -84,10 +84,9 @@ Implementation act 2015/296 does not detail responsibilities of national point o
 
 (7) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
 
-(8) Compare this to evolution of eDelivery. When it started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the appropriate of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon it evolved to a view that each ministry could have a e-Delivery node. Then, a view emerged that private entities too. This means 10,000s of nodes.
+(8) Compare this to evolution of eDelivery. When eDelivery started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the only viable model of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon eDelivery philosophy evolved - first to a view that each ministry could have a e-Delivery node, then to the view private entities could have their eDelivery nodes as well. (Why not, indeed?) This means ultimately 10,000s of nodes.
 
-(9) Our experience in operating similar networks (X-Road, national document exchange layer) is that a national authority as we are should limit its role to definition of technical protocols and minimal set trust establishment activities. 
-We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. We do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
+(9) Our experience in operating similar networks (X-Road and DHX, the national document exchange layer) is that as national authority we should limit our role to definition of technical protocols and minimal set trust establishment activities. We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. But we do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
 
 (10) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
  
