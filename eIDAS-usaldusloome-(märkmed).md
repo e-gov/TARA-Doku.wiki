@@ -17,35 +17,3 @@ CEF eID [töörühmad](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/J
 [eIDAS rakendusaktide nimekiri](https://ec.europa.eu/futurium/en/content/eidas-implementing-acts)
 
 [Trust configuration for eIDAS nodes](https://github.com/elegnamnden/eidas-trustconfig/blob/master/docs/eidas-trust-configuration.md)
-
-What is the role of "national point of single contact"?
-
-"The node operator shall communicate the metadata of the node management in a standardised machine processable manner and in a secure and trustworthy way." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 9-1
-
-Currently node operator publishes metadata at either 
-/ConnectorMetadata and /ServiceMetadata endpoint, depending on type of node (Connector or Proxy Service) 
-
-Node metadata contains claims that node operator itself can not made. First, that he is legal node operator.  
-I have understood that National eIDAS Authority (NEA) decides who can be Node Operator - and legitimises Node Operator. How is this done currently? NEA tells 
-
-Compare this to e-Delivery trust establishment mechanism. [](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/PKI+Service
-)
-
-
-_Node operator_ "the entity responsible for ensuring that the node performs correctly and reliably its functions as a connection point." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 2
-
-
-
-_National point of single contact_ - "each Member State shall designate a point of single contact." [(EU) 2015/296](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015D0296&from=EN). While implementation act does not detail, what are responsibilites of national point of single contact, it certainly is meant to be a national agency with authority to assure authenticy of node operator metadata. ("National eIDAS authority")
-
-_Member State_ - represented by national eIDAS authority
-
-_European Commission_ - represented by CEF
-
-_Central Metadata Repository operator_
-
-Node metadata of two types
-
-
-
-
