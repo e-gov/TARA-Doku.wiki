@@ -1,0 +1,54 @@
+- Autentimisteenuse TARA ülevaade
+  - PRAKTIKA: Autentimise läbitegemine näite-klientrakenduses
+    - https://tarademo.herokuapp.com või 
+    - https://tarawelcome.herokuapp.com
+  - Kellele? (Avaliku sektori asutustele)
+  - TARA-ga lahendatavad probleemid?
+    - siseriikliku kasutaja autentimine e-teenuses
+    - välismaalase autentimine e-teenuses (eIDAS)
+  - TARA kasu
+    - erinevad autentimismeetodid (täieneb)
+    - välismaalase eIDAS-autentimine
+- TARA kasutuselevõtt
+  - Protsessi sammud
+    - Äriline otsus, Liitumistaotlus, Tehniline liidestamine, Testimine, Toodangus käivitamine
+  - Arendaja roll
+    - abi ärilise otsuse tegemisel
+    - tehniline kavandamine
+    - Liidese teostamine OpenID Connect protokolli kohaselt
+- Tehniline kavandamine
+  - e-teenuste valik TARA-ga liidestamiseks
+  - seos asutuse senise autentimislahendusega
+- Liitumistaotlus 
+    - tehnilised andmed, mis tuleb esitada
+    - PRAKTIKA: liitumistaotluse koostamine
+- TARA kasutusvoog
+    - OpenID Connect ja OAuth 2.0 
+    - autentimispäring
+      - PRAKTIKA: autentimispäringu koostamine ja saatmine
+    - tagasipöördumispäring
+    - identsustõendi päring
+    - seansi moodustamine
+- Autentimispäringu koosseis
+- Tagasipöördumispäringu koosseis
+- Identsustõendi koosseis
+- TARA liidese turvalisuse tagamine
+  - OpenID Connect turvamehhanismid
+  - salasõna käitlemine
+  - Võltspäringu vastane kaitse (`state`)
+  - Identsustõendi kontrollimine
+    - allkiri, tõendi väljaandja, adressaat, ajaline kehtivus
+
+- Liidese programmeerimine
+  - Arendustöö maht
+  - Millist teeki kasutada?
+    - Liidese tegemine on lihtne ega nõua eritarkvara. Standardsed HTTP päringute, JSON-i ja veebiallkirja (JWK) töötlemise vahendid
+  - Näiterakendusi?
+    - https://e-gov.github.io/TARA-Doku/Naited
+    - soovi korral võime mõne näiterakenduse koodi lahti võtta
+
+- Liidese testimine
+
+- Tagasiside
+  - Milliseid omadusi TARA-lt veel sooviksite?
+ 
