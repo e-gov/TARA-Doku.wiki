@@ -51,13 +51,15 @@ A simple, yet secure technical system, offering the following functionalities, w
 - entering node metadata
 - publishing node metadata
 
-The technical system must be so simple that a new operator of "Trust Central" could install it with no problem or even rewrite it from scratch.
+The technical system must be so simple that a new operator of "Trust Central" could install it with no significant effort or even rewrite it from scratch. (Still, operator presumably has to have significant resources to provide for highly dependable and secure environment for technical system operation).
 
-"Trust Central" signs the "Trust Data". "Trust Central" published its signing public key. The key is brought to the attention of node operators by national eIDAS authorities (presumable already in node registration process). 
+"Trust Central" signs the "Trust Data" and publishes the signing public key. The key functions as trust anchor is brought to the attention of node operators by national eIDAS authorities (presumable already in node registration process). 
+
+Effect from the system would be significant. In eIDAS network of P proxy services and C connectors, proxy service node would need establish C trust anchors (20..100 or more). Connector service node would need to set 20..30 trust anchors.
 
 **Remarks**
 
-(1) There is no legal term "national eIDAS authority". eIDAS law speaks about "Member States", not "national eIDAS authorities". There is the legal term "national point of single contact"
+(1) eIDAS law has no term "national eIDAS authority", but speaks about "Member States". But "Member State" is too abstract for mechanised procedure. There is the legal term "national point of single contact"
 
 > "each Member State shall designate a point of single contact." [(EU) 2015/296](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015D0296&from=EN).
 
@@ -65,7 +67,7 @@ Implementation act 2015/296 does not detail responsibilities of national point o
 
 (2) Compare this to eDelivery model, where there are many "domain network" and no single national authority. Instead, "domain networks" are governed by EC directorates. That is, an entity is admitted to network by a "domain manager" from EC directorate. Domain networks governed by other principles are possible.
 
-(3) When it comes to technical format, should EC always choose the most dinosauric technology? JSON + JWK instead of XML?
+(3) When it comes to technical format, should EC always choose the most dinosauric technology? JSON + JWK instead of XML, al least in proof-of-concept stage?
 
 (4) Nordic Institute for Interoperability Solutions https://www.niis.org/ might be one model. However, there are certainly other, possibly much better models.
 
