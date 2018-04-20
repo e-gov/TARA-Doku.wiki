@@ -1,4 +1,4 @@
-Thank you for putting the proposal to a more accessible workspace. Here's my writeup. I tried to go through the process.
+Stefan, Thank you for putting the proposal to a more accessible workspace. Here's my writeup. I tried to go through the process.
 
 lease note, that if something is different from your proposal, in scope, terminology, or concept, then it not necessarily mean to critisize or propose different. I also have not yet read through all relevant context information and certainly am not even aware of many things.
 
