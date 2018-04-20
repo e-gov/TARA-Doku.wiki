@@ -1,3 +1,11 @@
+[CEF eID pealeht](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/eID)
+
+CEF eID [töörühmad](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/Join+a+closed+community+-+eID):
+- eIDAS eID Implementation
+- eIDAS Cooperation Network
+- eIDAS Technical Subgroup
+- eID Governance
+
 [eIDAS määrus](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2014.257.01.0073.01.ENG)
 
 [Koostöövõrgustiku rakendusotsus](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32015D0296) - Komisjoni rakendusotsus (EL) 2015/296, 24. veebruar 2015, millega kehtestatakse menetluskord liikmesriikidevaheliseks koostööks e-identimise valdkonnas / Commission Implementing Decision (EU) 2015/296 of 24 February 2015 establishing procedural arrangements for cooperation between Member States on electronic identification
