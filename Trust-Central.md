@@ -1,6 +1,6 @@
-Thank you for putting the proposal to a more accessible workspace. I tried to write it through.
+Thank you for putting the proposal to a more accessible workspace. Here's my writeup. I tried to go through the process.
 
-Disclaimer: Please note, that if something is different from your proposal then it not necessarily mean to critisize or propose different. I also have not yet read through all context information.
+lease note, that if something is different from your proposal, in scope, terminology, or concept, then it not necessarily mean to critisize or propose different. I also have not yet read through all relevant context information and certainly am not even aware of many things.
 
 -Priit
 
@@ -52,6 +52,8 @@ A simple, yet secure technical system, offering the following functionalities, w
 - entering node metadata
 - publishing node metadata
 
+The technical system must be so simple that a new operator of "Trust Central" could install it with no problem or even rewrite it from scratch.
+
 **Remarks**
 
 (1) There is no legal term "national eIDAS authority". eIDAS law speaks about "Member States", not "national eIDAS authorities". There is the legal term "national point of single contact"
@@ -79,7 +81,9 @@ We are willing to operate as a "Registration Authority". This involves admitting
 
 (8) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
  
-(9) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.  
+(9) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.
+
+(10) Of course, there are - and remain - philosophical concerns against a centralised system. However, no system can be fully decentralised. Central element should be kept to minimum and defined, limited purpose. Unrealistic expectations should not be put on centralised system. For example, a mechanised central system does not eliminate the need for out-of-band communication among eIDAS network participants.
 
 References
 
