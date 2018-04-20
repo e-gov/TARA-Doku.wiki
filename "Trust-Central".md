@@ -5,6 +5,8 @@ Estonian Information System Agency, priit.parmakson@ria.ee
 
 20.04.2018
 
+URL: [https://github.com/e-gov/TARA-Doku/wiki/%22Trust-Central%22](https://github.com/e-gov/TARA-Doku/wiki/%22Trust-Central%22)
+
 > "The node operator shall communicate the metadata of the node management in a standardised machine processable manner and in a secure and trustworthy way." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 9-1
 
 Implementation regulation is not very specific about what the "secure and trustworthy way" should be. In present practice eIDAS nodes are made known to each other and trust relationship established between them in informal, non-mechanised way.
