@@ -13,13 +13,13 @@ While maybe not so big problem today, with growth of eIDAS network, this becomes
 
 "Trust Central" is a concept for a more scalable system.
 
-Please note that this is a writeup from the basis of incomplete knowledge. Certainly I do not want to propose something different from Stefan's. Neither do I want to bring in different terminology. And I am not in position to comment on Stefan's proposal without thinking on the problem first myself. Therefore, please take this just as an envisioning exercise - a story that can and probably should be rewritten and/or merged with other stories.
+Please note that this is a writeup from the basis of incomplete knowledge. Certainly I do not want to propose something different from Stefan's [1]. Neither do I want to bring in different terminology. And I am not in position to comment on Stefan's proposal without thinking on the problem first myself. Therefore, please take this just as an envisioning exercise - a story that can and probably should be rewritten and/or merged with other stories.
 
 Let us start from the stipulation of 2015/1501 Art 9-1: "The node operator shall communicate the metadata [..]". There are things that node operator can say and assert - and things that he can say but can not assert. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
 
 Only national eIDAS authority can say who is legitimate node operator. (But see remarks 1 and 2 below). National eIDAS authority also must have a procedure to revoke a node operator from his status.
 
-We can envisage a system, resembling CEF eDelivery PKI Service [1], where:
+We can envisage a system, resembling CEF eDelivery PKI Service [2], where:
 - each national eIDAS authority has an account
 - and using a secure web browser interface, enters metadata about nodes:
   - node operator name
@@ -96,4 +96,6 @@ Implementation act 2015/296 does not detail responsibilities of national point o
 
 References
 
-[1] [CEF PKI Service](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/PKI+Service)
+[1] [Trust configuration for eIDAS nodes](https://github.com/elegnamnden/eidas-trustconfig/blob/master/docs/eidas-trust-configuration.md). Study report by Stefan Santesson. V 0.1, 2018-03-28
+
+[2] [CEF PKI Service](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/PKI+Service)
