@@ -6,7 +6,9 @@ Implementation regulation is not very specific about what the "secure and trustw
 
 While maybe not so big problem today, with growth of eIDAS network, this becomes burdensome, costly and error-prone. Even now, at least some Member States are not sure how exactly trust will be established. A more detailed procedure has been called. 
 
-"Trust Central" is a concept for a more scalable system. Please note that this is a writeup from the basis of incomplete knowledge. Certainly I do not want to propose something different from Stefan's. Neither do I want to bring in different terminology. Take this just as a story, an envisioning exercise - a story that can be rewritten and/or merged with other stories.
+"Trust Central" is a concept for a more scalable system.
+
+Please note that this is a writeup from the basis of incomplete knowledge. Certainly I do not want to propose something different from Stefan's. Neither do I want to bring in different terminology. And I am not in position to comment on Stefan's proposal without thinking on the problem first myself. Therefore, please take this just as an envisioning exercise - a story that can and probably should be rewritten and/or merged with other stories.
 
 Let us start from the stipulation of 2015/1501 Art 9-1: "The node operator shall communicate the metadata [..]". There are things that node operator can say and assert - and things that he can say but can not assert. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
 
@@ -71,22 +73,22 @@ Implementation act 2015/296 does not detail responsibilities of national point o
 
 (4) Nordic Institute for Interoperability Solutions https://www.niis.org/ might be one model. However, there are certainly other, possibly much better models.
 
-(3) Current eIDAS trust establishment procedures - and these are spelled out on abstract level only - and partly mismatch with current software (1.4) - which has been unsufficiently documented as well - perhaps do not separate clearly national eIDAS authority and node operator roles. Understandably, in many cases national eIDAS authority itself is operator of node.
+(5) Current eIDAS trust establishment procedures - and these are spelled out on abstract level only - and partly mismatch with current software (1.4) - which has been unsufficiently documented as well - perhaps do not separate clearly national eIDAS authority and node operator roles. Understandably, in many cases national eIDAS authority itself is operator of node.
 
-(4) However, slamming proxy and connector services into one node software installation is questionable. Gains from common components may not outweigh more complex configuration.
+(6) However, slamming proxy and connector services into one node software installation is questionable. Gains from common components may not outweigh more complex configuration.
 
-(5) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
+(7) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
 
-(6) Compare this to evolution of eDelivery. When it started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the appropriate of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon it evolved to a view that each ministry could have a e-Delivery node. Then, a view emerged that private entities too. This means 10,000s of nodes.
+(8) Compare this to evolution of eDelivery. When it started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the appropriate of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon it evolved to a view that each ministry could have a e-Delivery node. Then, a view emerged that private entities too. This means 10,000s of nodes.
 
-(7) Our experience in operating similar networks (X-Road, national document exchange layer) is that a national authority as we are should limit its role to definition of technical protocols and minimal set trust establishment activities. 
+(9) Our experience in operating similar networks (X-Road, national document exchange layer) is that a national authority as we are should limit its role to definition of technical protocols and minimal set trust establishment activities. 
 We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. We do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
 
-(8) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
+(10) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
  
-(9) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.
+(11) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.
 
-(10) Of course, there are - and remain - philosophical concerns against a centralised system. However, no system can be fully decentralised. Central element should be kept to minimum and defined, limited purpose. Unrealistic expectations should not be put on centralised system. For example, a mechanised central system does not eliminate the need for out-of-band communication among eIDAS network participants.
+(12) Of course, there are - and remain - philosophical concerns against a centralised system. However, no system can be fully decentralised. Central element should be kept to minimum and defined, limited purpose. Unrealistic expectations should not be put on centralised system. For example, a mechanised central system does not eliminate the need for out-of-band communication among eIDAS network participants.
 
 References
 
