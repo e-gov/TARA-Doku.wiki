@@ -1,14 +1,20 @@
-What is the role of "national point of single contact"?
+Thank you for putting the proposal to a more accessible workspace. I tried to write it through.
+
+Disclaimer: Please note, that if something is different from your proposal then it not necessarily mean to critisize or propose different. I also have not yet read through all context information.
+
+-Priit
+
+## Trust Central - the eIDAS node discovery and trust establishment system
 
 > "The node operator shall communicate the metadata of the node management in a standardised machine processable manner and in a secure and trustworthy way." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 9-1
 
-There are things that node operator can say and things that he can not. He can advertise his cryptocapabilities, but he himself can not declare himself node operator, declare his public/private attribute and choose type of his node (proxy or connector).  
+There are things that node operator can say and things that he can not. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
 
-Only national eIDAS authority can say who is legitimate node operator. (In closer look, situation is different for proxy service and connector service nodes. National eIDAS authority also must have a procedure to revoke a node operator from his status.
+Only national eIDAS authority can say who is legitimate node operator. (But see remarks 1 and 2 below). National eIDAS authority also must have a procedure to revoke a node operator from his status.
 
 We can envisage a system, resembling CEF eDelivery PKI Service [1], where:
 - each national eIDAS authority has account
-- and using secure web browser interface, enters metadata about nodes:
+- and using a secure web browser interface, enters metadata about nodes:
   - node operator name
   - node metadata URL
   - node country
@@ -17,46 +23,64 @@ We can envisage a system, resembling CEF eDelivery PKI Service [1], where:
   - node sector (public, private, mixed(?))
   - node metadata signature certificate (public key in X.509 format)
 
-The system can be named eIDAS Trust Central or like that (many names possible). We use provisory name "Trust Central (TC)" here (finding the best name is not focus here). Trust Central has to be governed by strict rules and procedures - these are best established by Member States). Management Board with equal representation of Member States. Charter. Trust Central can be operated by a public or even private body, under contract with Management Board. (Compare with CEF eDelivery PKI Service, where EC has contracted private companies to provide technical certification services).
+(See remark 3).
 
-Node that the data set gathered in "Trust Central" is not complete metadata about nodes. Node operators still publish metada, according to SAML protocol. Data gathered in "Trust Central" is minimal data required to establish trust in expanding eIDAS network. 
+The system can be named "eIDAS Trust Central" or like that (many names possible). We use a provisory name "Trust Central" here (finding the best name is not focus here).
+
+"Trust Central" has to operate in conformance to detailed and exact policy (similar to certification policy).
+
+"Trust Central" has to be governed by interested Member States (represented by national eIDAS authorities). Charter.  Management Board, with equal representation of Member States. Open to join for other countries. (See remark 4).
+
+"Trust Central" can be operated by a public or even private body, under contract with Management Board. Compare with CEF eDelivery PKI Service, where EC has contracted private companies to provide technical certification services.
+
+"Trust Central", adhering to the principle of single responsibility, focuses on solving a single problem - mechanisation of trust establishment in eIDAS network (among eIDAS nodes). Accordingly, data gathered in "Trust Central" is minimal data required to establish trust in the growing eIDAS network.
+
+"Trust Central", in secondary role, functions as node discovery service.
+
+"Trust Central" does not gather complete metadata about nodes. Node operators will still publish metadata, according to eIDAS SAML protocol. 
 
 "Trust Central" compiles a daily machine-readable list of aforementioned trust data ("Trust Data") and makes it publicly available.
-(Alternative: makes it available only to node operators and national eIDAS authorities).
+- Alternative: makes it available only to node operators and national eIDAS authorities. Analysis needed to establish if hiding of that data is necessary and feasible. Nodes publish some data in any case.
 
 Node operators use "Trust Data" as follows:
+- Connector service operator discovers from "Trust Data" available proxy services and their essential characteristics.
+For detailed metadata, operator makes a SAML request to proxy service, using "Trust Data" as instrument.
+- Proxy service operator uses "Trust Central" to verify legitimacy and authenticity of incoming authentication requests.   
 
-Connector service operator discovers from "Trust Data" available proxy services and their essential characteristics (.
-For detailed metadata, operator makes a SAML request to proxy service metadata URL, and verifies received metadata signature against certificate from "Trust Data".
+A simple, yet secure technical system, offering the following functionalities, will be developed to enable "Trust Central" operation:
+- accounts of national eIDAS authorities
+- entering node metadata
+- publishing node metadata
 
-Proxy service operator uses "Trust Central" to verify legitimacy and authenticity of incoming authentication requests.   
+**Remarks**
 
-- - -
-
-Remarks. 
-
-(1) eIDAS law speaks about "Member States", not "national eIDAS authorities". There is the legal term "national point of single contact"
+(1) There is no legal term "national eIDAS authority". eIDAS law speaks about "Member States", not "national eIDAS authorities". There is the legal term "national point of single contact"
 
 > "each Member State shall designate a point of single contact." [(EU) 2015/296](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015D0296&from=EN).
 
-Implementation act 2015/296 does not detail responsibilities of national point of single contact. In practice, however, it certainly is meant to be a national agency with single authority define who is node operator. ("National eIDAS authority")
+Implementation act 2015/296 does not detail responsibilities of national point of single contact. In practice, however, it certainly is meant to be a national agency with _single_ authority define who is node operator. ("National eIDAS authority")
 
-Compare this to eDelivery model, where there are many "domain network" and no single national authority. (Instead, "domain networks" are governed by EC directorates).
+(2) Compare this to eDelivery model, where there are many "domain network" and no single national authority. Instead, "domain networks" are governed by EC directorates. That is, an entity is admitted to network by a "domain manager" from EC directorate. Domain networks governed by other principles are possible.
 
-(2) Current eIDAS trust establishment procedures - and these are spelled out on abstract level only - and partly mismatch with current software (1.4) - which has been unsufficiently documented as well - perhaps do not separate clearly national eIDAS authority and node operator roles. Understandably, in many cases national eIDAS authority itself is operator of node.
+(3) When it comes to technical format, should EC always choose the most dinosauric technology? JSON + JWK instead of XML?
 
-(3) However, slamming proxy and connector services into one node software installation is questionable. Gains from common components may not outweigh more complex configuration.
+(4) Nordic Institute for Interoperability Solutions https://www.niis.org/ might be one model. However, there are certainly other, possibly much better models.
 
-(4) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
+(3) Current eIDAS trust establishment procedures - and these are spelled out on abstract level only - and partly mismatch with current software (1.4) - which has been unsufficiently documented as well - perhaps do not separate clearly national eIDAS authority and node operator roles. Understandably, in many cases national eIDAS authority itself is operator of node.
 
-(5) Compare this to evolution of eDelivery. When it started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the appropriate of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon it evolved to a view that each ministry could have a e-Delivery node. Then, a view emerged that private entities too. This means 10,000s of nodes.
+(4) However, slamming proxy and connector services into one node software installation is questionable. Gains from common components may not outweigh more complex configuration.
 
-(6) Our experience in operating similar networks (X-Road, national document exchange layer) is that a national authority as we are should limit its role to definition of technical protocols and minimal set trust establishment activities. 
+(5) There is no convincing, generally applicable justification for the "1 connector per country" model. Meant to protect proxy service operators from help requests. Meant to solve the trust problem. Meant to protect national e-services from SAML protocol. However, there must be a secure protocol anyway to connect national e-services to national connector. SAML SSO is not that much different from OpenID Connect from implementation effort point of view. Therefore, if a mechanised solution to trust problem become available, there is no need for middleman.
+
+(6) Compare this to evolution of eDelivery. When it started, in 2013, in e-SENS project, all participating countries, except Estonia, saw the "4-corner model" as the appropriate of cross-border public sector data exchange. (4-corner means a single concentrator node per country). However, very soon it evolved to a view that each ministry could have a e-Delivery node. Then, a view emerged that private entities too. This means 10,000s of nodes.
+
+(7) Our experience in operating similar networks (X-Road, national document exchange layer) is that a national authority as we are should limit its role to definition of technical protocols and minimal set trust establishment activities. 
 We are willing to operate as a "Registration Authority". This involves admitting entities to network. Certification Authority function is outsourced to a joint venture of banks and telecoms. We do not want actual data traffic go through our systems. In this respect, multiplication of connectors is a good trend.
 
-(7) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
+(8) If CEF developed connector sofware could be made so simple, that e-service operators could integrate it directly, then the need for intra-country protocol disappears. However, this would means 100s or 1000s of connector nodes - and a mechanised trust management solution.
  
-(8) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the proposal. 
+(9) Some PKI and trust management expert was written that every tenfold increase in number of parties necessitates a completely different trust architecture. This supports the need to work out a more scalable trust management solution, even if the community size could be still manageable today.  
 
-[1] [CEF PKI Service](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/PKI+Service
-)
+References
+
+[1] [CEF PKI Service](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/PKI+Service)
