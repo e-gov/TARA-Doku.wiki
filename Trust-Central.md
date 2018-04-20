@@ -1,12 +1,18 @@
-Stefan, Thank you for putting the proposal to a more accessible workspace. Here's my writeup. I tried to go through the process.
+Thank you for putting the proposal to a more accessible workspace. Here's my exploratory writeup. I tried to go through the process.
 
-lease note, that if something is different from your proposal, in scope, terminology, or concept, then it not necessarily mean to critisize or propose different. I also have not yet read through all relevant context information and certainly am not even aware of many things.
+Please note, my purpose is not to propose something different. I just attempted to write it through. Also I have not yet read through all relevant context information and certainly am not even aware of many things.
 
 -Priit
 
-## Trust Central - the eIDAS node discovery and trust establishment system
+## "Trust Central" - the eIDAS node discovery and trust establishment system
 
 > "The node operator shall communicate the metadata of the node management in a standardised machine processable manner and in a secure and trustworthy way." [(EU) 2015/1501](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1501&from=EN), Art 9-1
+
+Implementation regulation is not very specific what the "secure and trustworthy way" could be. Currently, eIDAS nodes are made known to each other and trust relationship established in informal, non-mechanised way.
+
+With growth of eIDAS network, this becomes burdensome. Even now, Member States are not sure how exactly trust will be established. A more detailed procedure has been called. 
+
+"Trust Central" is a concept of a procedure and a corresponding system that increases scalability of trust management in eIDAS network.
 
 There are things that node operator can say and things that he can not. He can advertise his cryptocapabilities, but he himself neither can declare himself node operator, nor declare his public/private type value nor his node type (proxy or connector).  
 
@@ -53,6 +59,8 @@ A simple, yet secure technical system, offering the following functionalities, w
 - publishing node metadata
 
 The technical system must be so simple that a new operator of "Trust Central" could install it with no problem or even rewrite it from scratch.
+
+"Trust Central" signs the "Trust Data". "Trust Central" published its signing public key. The key is brought to the attention of node operators by national eIDAS authorities (presumable already in node registration process). 
 
 **Remarks**
 
