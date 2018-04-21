@@ -45,15 +45,14 @@ PRAKTIKA II: Liitumistaotluse koostamine (Holger)
 - identsustõendi päring
 - seansi moodustamine
 
-#### 6 TARAs liikuvatest andmetest detailselt (Aare, PriitR)
+#### 6 TARAs liikuvatest andmetest detailselt (Aare)
 - Autentimispäring
-
-PRAKTIKA III: Autentimispäringu koostamine ja saatmine (Aare, PriitR)
-
 - Tagasipöördumispäring
 - Identsustõend
   - `profile_attributes` 
   - välismaalase andmed ja nende tähendus
+
+PRAKTIKA III: Autentimispäringu koostamine ja saatmine (Aare)
 
 #### 7 TARA liidese turvalisuse tagamine (PriitP)
 - OpenID Connect turvamehhanismid
@@ -62,7 +61,7 @@ PRAKTIKA III: Autentimispäringu koostamine ja saatmine (Aare, PriitR)
 - Identsustõendi kontrollimine
   - allkiri, tõendi väljaandja, adressaat, ajaline kehtivus
 
-#### 8 Liidese programmeerimine (Aare, PriitR)
+#### 8 Liidese programmeerimine (Aare)
 - Arendustöö maht
 - Millist teeki või vahendit kasutada?
 - Näiterakendusi?
