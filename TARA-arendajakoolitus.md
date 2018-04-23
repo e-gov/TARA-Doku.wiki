@@ -65,7 +65,7 @@ PRAKTIKA III: Autentimispäringu koostamine ja saatmine (Aare)
 - Arendustöö maht
 - Millist teeki või vahendit kasutada?
 - Näiterakendusi?
-  - https://e-gov.github.o/TARA-Doku/Naited
+  - https://e-gov.github.io/TARA-Doku/Naited
   - Näiterakenduste koodi lahtivõtmine ja tutvustamine (kuulajate soovil)
 
 #### 9 Liidese testimine (Holger v Aare)
