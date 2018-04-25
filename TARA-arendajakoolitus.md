@@ -68,7 +68,9 @@ PRAKTIKA III: Autentimispäringu koostamine ja saatmine (Aare)
   - https://e-gov.github.io/TARA-Doku/Naited
   - Näiterakenduste koodi lahtivõtmine ja tutvustamine (kuulajate soovil)
 
-#### 9 Liidese testimine (Holger v Aare)
+#### 9 Liidese testimine (Holger ja Aare)
+- Testimisvahendid
+- Testandmed
 
 #### 10 Arendaja tagasiside (Annika)
 - Milliseid omadusi TARA-lt veel sooviksite? (diskussioon)
